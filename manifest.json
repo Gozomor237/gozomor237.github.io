@@ -1,0 +1,25 @@
+{
+  "name": "AGROSSIGNOL",
+  "short_name": "AGROSSIGNOL",
+  "description": "Smart agricultural platform: connect, value and innovate for African farmers.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1F5C3A",
+  "icons": [
+    {
+      "src": "agrossignol-logo-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "agrossignol-logo-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
